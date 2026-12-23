@@ -136,12 +136,12 @@ dialog form{display:flex;flex-direction:column;gap:14px}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 16px;border-radius:12px;background:var(--strong);color:var(--canvas);font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.4);max-width:calc(100vw - 30px)}
 #toast .link{color:var(--canvas);text-decoration:underline;padding:6px}
 .pop{position:absolute;right:0;top:calc(100% + 6px);z-index:30;background:var(--raised);border:1px solid var(--line2);border-radius:15px;box-shadow:0 8px 24px rgba(0,0,0,.35);padding:5px;min-width:260px}
-.pop button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;width:100%;padding:8px 12px;border-radius:10px}
-.pop button:hover,.pop button:focus-visible{background:var(--nsoft)}.pop button[aria-checked=true]{background:var(--asoft)}
+.pop:not(.set) button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;width:100%;padding:8px 12px;border-radius:10px}
+.pop:not(.set) button:hover,.pop:not(.set) button:focus-visible{background:var(--nsoft)}.pop button[aria-checked=true]{background:var(--asoft)}
 .pop button small{color:var(--muted)}
 .ddw{position:relative}
 .dd{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 10px 0 12px;border:1px solid var(--line2);border-radius:10px;background:none;color:var(--text);font-weight:600;cursor:pointer;white-space:nowrap}.dd:hover{border-color:var(--accent)}
-.dd svg{transition:transform .15s}.dd[aria-expanded=true] svg{transform:rotate(180deg)}
+.dd svg{transition:transform .15s}.dd[aria-expanded=true]:not(.av0) svg{transform:rotate(180deg)}
 .search{min-height:40px;padding:0 12px;border:1px solid var(--line2);border-radius:10px;background:var(--surface);font-size:16px;width:260px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media(max-width:600px){table{font-size:13px}.stk thead{display:none}.stk tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}.stk td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stk td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted);font-size:12px}.stk td:empty{display:none}}

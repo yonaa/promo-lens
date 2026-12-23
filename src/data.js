@@ -13,12 +13,15 @@ const CATS = [
   ['bags', 'Bags', [['Tote bag', 299, .62, 45, 1.9], ['Crossbody bag', 349, .61, 38, 2.0], ['Backpack', 429, .55, 26, 1.4]]],
   ['acc', 'Accessories', [['Leather belt', 189, .64, 43, .7], ['Cap', 129, .66, 57, .8], ['Silk scarf', 159, .65, 33, .9], ['Sock pack', 79, .6, 96, .5]]]
 ];
-// disc = share off the price, spend = ads and store material in Rp thousand
+// disc = share off the price, spend = ads and store material in Rp thousand, budget = what was planned for it
 const PROMOS = [
-  { id: 'p1', n: 'Independence Week', a: di(8, 10), z: di(8, 23), disc: .2, spend: 38000, cats: ['tops', 'bottoms', 'acc'], dip: .1 },
-  { id: 'p2', n: 'Shoe and Bag Festival', a: di(9, 14), z: di(9, 27), disc: .15, spend: 26000, cats: ['shoes', 'bags'], dip: .04 },
-  { id: 'p3', n: '10.10 Online Rush', a: di(10, 8), z: di(10, 14), disc: .35, spend: 96000, cats: CATS.map(c => c[0]), dip: .14, ch: { java: .35, outer: .3, online: 1.9 } },
-  { id: 'p4', n: 'November Big Sale', a: di(11, 2), z: di(11, 15), disc: .3, spend: 64000, cats: ['tops', 'dresses', 'outer', 'bags'], dip: .1 }
+  { id: 'p1', n: 'Independence Week', a: di(8, 10), z: di(8, 23), disc: .2, spend: 38000, budget: 40000, cats: ['tops', 'bottoms', 'acc'], dip: .1 },
+  { id: 'p2', n: 'Shoe and Bag Festival', a: di(9, 14), z: di(9, 27), disc: .15, spend: 26000, budget: 30000, cats: ['shoes', 'bags'], dip: .04 },
+  { id: 'p3', n: '10.10 Online Rush', a: di(10, 8), z: di(10, 14), disc: .35, spend: 96000, budget: 80000, cats: CATS.map(c => c[0]), dip: .14, ch: { java: .35, outer: .3, online: 1.9 } },
+  { id: 'p4', n: 'November Big Sale', a: di(11, 2), z: di(11, 15), disc: .3, spend: 64000, budget: 70000, cats: ['tops', 'dresses', 'outer', 'bags'], dip: .1 }
 ];
 // product, channel, first and last day without stock
 const OUT = [['dresses-0', 'java', di(11, 7), di(11, 15)], ['dresses-0', 'outer', di(11, 9), di(11, 15)], ['bags-1', 'online', di(11, 12), di(11, 15)], ['shoes-0', 'online', di(9, 25), di(9, 27)], ['tops-1', 'online', di(10, 12), di(10, 14)]];
+
+// invented store areas: id, name, channel, share of that channel, position on the map
+const AREAS = [['jkt', 'Jakarta', 'java', .5, 270, 302], ['smg', 'Semarang', 'java', .2, 345, 319], ['sby', 'Surabaya', 'java', .3, 394, 325], ['mdn', 'Medan', 'outer', .3, 98, 97], ['plm', 'Palembang', 'outer', .2, 226, 235], ['bpn', 'Balikpapan', 'outer', .14, 480, 198], ['mks', 'Makassar', 'outer', .2, 534, 280], ['dps', 'Denpasar', 'outer', .16, 445, 354]];
