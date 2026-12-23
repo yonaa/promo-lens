@@ -1,6 +1,8 @@
 # Promo Lens
 
-**Live:** https://yonaa.github.io/promo-lens/
+Introduction: https://yonaa.github.io/promo-lens/
+
+Demo: https://yonaa.github.io/promo-lens/demo/
 
 Clickable demo of a retail promotion analysis: did the promo work, where did the money go, and what to change next time. The retailer, products and sales are fictional.
 
@@ -21,6 +23,6 @@ Clickable demo of a retail promotion analysis: did the promo work, where did the
 - What-if: a straight-line estimate, only up to the discount that was tested.
 
 ## Build and test
-`./build.sh` joins `src/` into one `index.html`. `JSDOM_PATH=<folder of jsdom> node smoke.js` runs the checks.
+`./build.sh` joins `src/` into one `demo/index.html`. `JSDOM_PATH=<folder of jsdom> node smoke.js` runs the checks.
 
 Map outline: Natural Earth, public domain. Font: Libre Franklin, SIL Open Font License.

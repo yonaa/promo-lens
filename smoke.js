@@ -1,5 +1,5 @@
 // node smoke.js  (JSDOM_PATH: folder of an installed jsdom)
-const { JSDOM } = require(process.env.JSDOM_PATH || 'jsdom'), html = require('fs').readFileSync(__dirname + '/index.html', 'utf8');
+const { JSDOM } = require(process.env.JSDOM_PATH || 'jsdom'), html = require('fs').readFileSync(__dirname + '/demo/index.html', 'utf8');
 let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log('FAIL', m)); }, sleep = (ms = 15) => new Promise(r => setTimeout(r, ms));
 (async () => {
   const errs = [], w = new JSDOM(html, { runScripts: 'dangerously', url: 'https://x.test/', pretendToBeVisual: true, beforeParse(w) { w.scrollTo = () => {}; w.matchMedia = () => ({ matches: true }); w.addEventListener('error', e => errs.push(e.message)); } }).window, d = w.document, $ = s => d.querySelector(s), $$ = s => [...d.querySelectorAll(s)], E = x => w.eval(x), near = (a, b) => Math.abs(a - b) < 1;
