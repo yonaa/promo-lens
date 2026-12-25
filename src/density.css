@@ -4,9 +4,9 @@
 .compact .ghost{width:36px;height:36px}.compact .btn{padding:0 12px}
 .compact .field input{font-size:14px}
 .compact .btn.sm,.compact .chip,.compact .sg button,.compact #nav a,.compact .pop button{min-height:32px}
-.compact #top{padding:6px 20px}.compact #view{padding:12px 20px 14px;gap:10px}
-.compact .hd h1{font-size:20px}.compact .card h2{font-size:14px}.compact .sto .xl{font-size:20px}
-.compact .card{padding:12px 14px;gap:8px}.compact .c-map{padding:0}.compact .k-all{padding:0}.compact .kpi{padding:10px 15px;gap:4px}.compact .kpi .v{font-size:24px}
-.compact .dash,.compact .kp,.compact .sto,.compact .pla,.compact .stk{gap:10px}
+.compact #top{padding:6px 20px}.compact #view{padding:18px 20px 24px;gap:16px}
+.compact .hd h1{font-size:22px}.compact .card h2{font-size:14px}.compact .sto .xl{font-size:20px}
+.compact .card{padding:18px;gap:12px}.compact .c-map{padding:0}.compact .k-all{padding:0}.compact .kpi{padding:10px 15px;gap:4px}.compact .kpi .v{font-size:24px}
+.compact .g12,.compact .stk,.compact .stack{gap:16px}
 .compact .tbl td{padding:0 10px;height:36px}.compact .tbl th{padding:6px 10px}
 .compact input[type=range]{height:28px}.compact .chk{padding:3px 0}

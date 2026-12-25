@@ -26,3 +26,5 @@ Clickable demo of a retail promotion analysis: did the promo work, where did the
 `./build.sh` joins `src/` into one `demo/index.html`. `JSDOM_PATH=<folder of jsdom> node smoke.js` runs the checks.
 
 Map outline: Natural Earth, public domain. Font: Libre Franklin, SIL Open Font License.
+
+Discount slider: idea from React Bits (https://reactbits.dev), WakeSlider by David Haz, MIT + Commons Clause, rewritten in plain JavaScript.
