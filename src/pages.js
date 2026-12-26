@@ -1,5 +1,5 @@
 // The other pages: all promos, story, planning, stock.
-const hb = (L, f, c = 'var(--accent)') => { const mx = Math.max(1, ...L.map(x => Math.abs(x[1]))); return `<ul class="hb">${L.map(x => `<li>${x[2] ? `<a class="lk" href="${x[2]}">${x[0]}</a>` : `<span>${x[0]}</span>`}<span class="mb" aria-hidden="true"><i style="width:${f1(Math.max(1, Math.abs(x[1]) / mx * 100))}%;background:${x[3] || c}"></i></span><b class="n">${f(x[1])}</b></li>`).join('')}</ul>`; };
+const hb = (L, f, c = 'var(--accent-g)') => { const mx = Math.max(1, ...L.map(x => Math.abs(x[1]))); return `<ul class="hb">${L.map(x => `<li>${x[2] ? `<a class="lk" href="${x[2]}">${x[0]}</a>` : `<span>${x[0]}</span>`}<span class="mb" aria-hidden="true"><i style="width:${f1(Math.max(1, Math.abs(x[1]) / mx * 100))}%;background:${x[3] || c}"></i></span><b class="n">${f(x[1])}</b></li>`).join('')}</ul>`; };
 const share = L => { const t = L.reduce((a, x) => a + x[1], 0) || 1; L = L.map(x => [x[0], x[1] / t * 100]).filter(x => x[1] > .5).sort((a, b) => b[1] - a[1]); if (L.length > 4) L = [...L.slice(0, 3), ['Other', L.slice(3).reduce((a, x) => a + x[1], 0)]]; return `<div class="shr">${L.map(x => `<div style="flex:${f1(x[1])} 1 0" title="${x[0]}: ${nf(x[1])}%"><b>${nf(x[1])}%</b><span>${x[0]}</span></div>`).join('')}</div>`; };
 const good = v => v < 0 ? 'neg' : 'pos';
 
