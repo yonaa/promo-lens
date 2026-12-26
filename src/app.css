@@ -75,3 +75,5 @@ i.k-b{background:var(--grey)}i.k-p{background:var(--accent)}i.k-z{background:var
 /* stock: two big charts, so this page fills the window in both directions */
 @media(min-width:1001px){#view.v-stock{max-width:none;min-height:calc(100vh - var(--top,53px))}.v-stock .stk{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);flex:1}}
 .light .shr b,.light .tree button:not([aria-pressed=true]){background:var(--track)}
+/* phone: product names wrap instead of being cut */
+@media(max-width:700px){.mt tbody th,.mt tbody .lk{white-space:normal;overflow:visible}}
